@@ -1,0 +1,26 @@
+[
+    {
+        "question": "What kind of projects do you take on?",
+        "answer": "Landing pages, portfolio and business websites, and small web applications. I can also add machine learning features such as image classification when a project needs them."
+    },
+    {
+        "question": "Which technologies do you use?",
+        "answer": "HTML, CSS, JavaScript and Bootstrap for the front end, and Python and Java for programming and machine learning work."
+    },
+    {
+        "question": "Are you available for work?",
+        "answer": "Yes. I'm open to web development roles, freelance projects and collaborations."
+    },
+    {
+        "question": "How do we get started?",
+        "answer": "Send a message through the contact page with a few details about your idea. I'll reply with a few questions and the next steps."
+    },
+    {
+        "question": "Will my website work on mobile?",
+        "answer": "Yes. Every website I build is responsive and checked across phone, tablet and desktop screen sizes."
+    },
+    {
+        "question": "Can you improve an existing website?",
+        "answer": "Yes. I can help with redesigns, responsive fixes, bug fixes and general improvements to an existing site."
+    }
+]

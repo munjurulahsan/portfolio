@@ -3,388 +3,456 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="keywords"
-    content="Munjurul Ahsan Munna, portfolio, UI UX designer, web developer, machine learning, project management" />
-  <meta name="description"
-    content="Portfolio of Md. Munjurul Ahsan Munna, a CSE graduate focused on UI/UX design, web technologies, machine learning, and project management." />
+  <title>Portfolio | Munjurul Ahsan Munna</title>
+  <meta name="description" content="Portfolio of Md. Munjurul Ahsan Munna, a web developer and CSE graduate from Dhaka building fast, responsive websites and web applications.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&family=Mrs+Saint+Delafield&display=swap"
+    rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
   <!-- Custom CSS -->
   <link rel="stylesheet" href="./assets/css/style.css">
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
   <!-- Favicon -->
-  <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
-  <title>Portfolio | Munjurul Ahsan Munna</title>
+  <link id="favicon" rel="shortcut icon" href="./assets/images/favicon-munna.png" type="image/png">
 </head>
 
-<body oncontextmenu="return false">
+<body id="top" data-root="./" data-page="home" data-load="skills projects testimonials pricing faq" oncontextmenu="return false">
 
-  <!-- pre loader -->
-  <!-- <div class="loader-container">
-  <img draggable="false" src="./assets/images/preloader.gif" alt="">
-</div> -->
+  <div data-component="nav"></div>
 
-  <!-- navbar starts -->
-  <header>
-    <a href="/" class="logo"><i class="fas fa-code"></i> Munna</a>
+  <main>
 
-    <div id="menu" class="fas fa-bars"></div>
-    <nav class="navbar">
-      <ul>
-        <li><a class="active" href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-  <!-- navbar ends -->
-
-
-  <!-- hero section starts -->
-  <section class="home" id="home">
-    <div id="particles-js"></div>
-
-    <div class="content">
-      <h2>Hi There,<br /> I'm Munjurul Ahsan <span>Munna</span></h2>
-      <p>i am into <span class="typing-text"></span></p>
-      <a href="#about" class="btn"><span>About Me</span>
-        <i class="fas fa-arrow-circle-down"></i>
-      </a>
-      <div class="socials">
-        <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/munjurul-ahsan/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-          <li><a class="mail" aria-label="Email" href="mailto:munjurulahsan@gmail.com"><i
-                class="fas fa-envelope"></i></a></li>
-          <li><a class="phone" aria-label="Phone" href="tel:+8801711127303"><i class="fas fa-phone"></i></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="image">
-      <img draggable="false" class="tilt" src="./assets/images/munna-formal.jpg" alt="Md. Munjurul Ahsan Munna">
-    </div>
-  </section>
-  <!-- hero section ends -->
-
-
-  <!-- about section starts -->
-  <section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-
-    <div class="row">
-
-      <div class="image">
-        <img draggable="false" class="tilt" src="./assets/images/munna-formal.jpg" alt="Md. Munjurul Ahsan Munna">
-      </div>
-      <div class="content">
-        <h3>I'm Munna</h3>
-        <span class="tag">UI/UX Designer & CSE Graduate</span>
-
-        <p>I am a Computer Science and Engineering graduate from Daffodil International University based in Dhaka,
-          Bangladesh.
-          I focus on UI/UX design, web technologies, machine learning, and project management.
-          I enjoy designing user-centered digital products in Figma and building practical web and AI-based solutions
-          for real-world problems. </p>
-
-        <div class="box-container">
-          <!-- <div class="box">
-              <p><span> age: </span> 20</p>
-              <p><span> phone : </span> +91 XXX-XXX-XXXX</p>
-            </div> -->
-          <div class="box">
-            <p><span> email : </span> munjurulahsan@gmail.com</p>
-            <p><span> place : </span> Mirpur, Dhaka, Bangladesh</p>
+    <!-- hero section starts -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <h1 class="hero-title" data-split>Designing clear, useful <span class="muted">products</span></h1>
+            <p class="hero-sub">I'm Munjurul Ahsan Munna — a web developer and CSE graduate from Dhaka,
+              building fast, responsive websites and practical web applications.</p>
+            <div class="btn-row hero-btns">
+              <a href="./assets/docs/CV_Munna.pdf" target="_blank" class="btn btn-resume">Resume <i
+                  class="ph ph-caret-right"></i></a>
+              <a href="./contact/" class="btn btn-light">Get in touch</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat">
+                <strong><span data-count="15">15</span>+</strong>
+                <span>Skills &amp; tools</span>
+              </div>
+              <div class="stat">
+                <strong><span data-count="6">6</span></strong>
+                <span>Featured projects</span>
+              </div>
+              <div class="stat">
+                <strong>2025</strong>
+                <span>CSE graduate</span>
+              </div>
+            </div>
           </div>
-        </div>
 
-        <div class="resumebtn">
-          <a href="./assets/docs/CV_Munna.pdf" target="_blank" class="btn"><span>Resume</span>
-            <i class="fas fa-chevron-right"></i>
+          <div class="hero-visual">
+            <img src="./assets/images/munna-cutout.webp" alt="Md. Munjurul Ahsan Munna" draggable="false"
+              width="820" height="945">
+          </div>
+
+          <a href="./contact/" class="hero-float">
+            <div>
+              <small>Open to work</small>
+              <h3>Available for opportunities</h3>
+              <p>Share a few details and I'll get back to you with a clear direction.</p>
+            </div>
+            <span class="icon-btn"><i class="ph ph-arrow-up-right"></i></span>
           </a>
         </div>
 
+        <div class="marquee" aria-label="Tools I use">
+          <div class="marquee-track" id="marquee-track"></div>
+        </div>
       </div>
-    </div>
-  </section>
-  <!-- about section ends -->
+    </section>
+    <!-- hero section ends -->
 
-  <!-- skills section starts -->
-  <section class="skills" id="skills">
 
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
+    <!-- benefits section starts -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="pill">Benefits</span>
+          <h2>Discover why I stand out</h2>
+          <p>Building clean, responsive websites that communicate clearly, guide visitors smoothly and support real
+            goals.</p>
+        </div>
 
-    <div class="container">
-      <div class="row" id="skillsContainer">
-
-        <!-- <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
-                <span>AdobeXD</span>
+        <div class="benefits">
+          <article class="card benefit" data-reveal>
+            <div class="benefit-visual vis-code" aria-hidden="true">
+              <div class="window">
+                <div class="window-bar"><i></i><i></i><i></i></div>
+                <pre><span class="c-tag">&lt;section</span> <span class="c-attr">class</span>=<span class="c-str">"hero"</span><span class="c-tag">&gt;</span>
+  <span class="c-tag">&lt;h1&gt;</span>Hello, world<span class="c-tag">&lt;/h1&gt;</span>
+  <span class="c-tag">&lt;a</span> <span class="c-attr">class</span>=<span class="c-str">"btn"</span><span class="c-tag">&gt;</span>Start<span class="c-tag">&lt;/a&gt;</span>
+<span class="c-tag">&lt;/section&gt;</span></pre>
               </div>
-            </div> -->
-
-      </div>
-    </div>
-  </section>
-  <!-- skills section ends -->
-
-
-  <!-- education section starts -->
-  <section class="education" id="education">
-
-    <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
-
-    <div class="box-container">
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assets/images/educat/diu.jpg" alt="">
-        </div>
-        <div class="content">
-          <h3>Bachelor of Science in Computer Science and Engineering</h3>
-          <p>Daffodil International University</p>
-          <h4>2025 | CGPA 3.18 / 4.00</h4>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assets/images/educat/college.jpg" alt="">
-        </div>
-        <div class="content">
-          <h3>Higher Secondary Certificate | Science</h3>
-          <p>Government Azizul Haque College, Bogura | Rajshahi Board</p>
-          <h4>2020 | GPA 5.00</h4>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assets/images/educat/school.jpg" alt="">
-        </div>
-        <div class="content">
-          <h3>Secondary School Certificate | Science</h3>
-          <p>Shimuldair High School, Kazipur, Sirajganj | Rajshahi Board</p>
-          <h4>2018 | GPA 5.00</h4>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  <!-- education section ends -->
-
-
-
-  <!-- experience section starts -->
-  <section class="experience" id="experience">
-
-    <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
-
-    <div class="timeline">
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>UI/UX Design & Web Projects</h2>
-          </div>
-          <div class="desc">
-            <h3>Designer & Developer</h3>
-            <p>Hands-on work with Figma, HTML, CSS, Bootstrap, and client-focused digital products</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>AI & Data-Driven Applications</h2>
-          </div>
-          <div class="desc">
-            <h3>Machine Learning Project Work</h3>
-            <p>Built and deployed AI-based solutions including image classification and data-driven applications</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>DIU_CYBERCON 2025</h2>
-          </div>
-          <div class="desc">
-            <h3>Organizer | National CTF Competition</h3>
-            <p>2025</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>Project Management</h2>
-          </div>
-          <div class="desc">
-            <h3>Team Collaboration & Planning</h3>
-            <p>Basic project management experience across academic and practical technology work</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>Computer Systems Support</h2>
-          </div>
-          <div class="desc">
-            <h3>Windows & General IT</h3>
-            <p>Windows 7, 8, 10, 11, basic system repair, Office tools, email, and web research</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>Language Skills</h2>
-          </div>
-          <div class="desc">
-            <h3>English & Bengali</h3>
-            <p>Good at listening, reading, writing, and speaking</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="morebtn">
-      <a href="./experience/" class="btn"><span>View All</span>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-    </div>
-
-    </div>
-
-  </section>
-  <!-- experience section ends -->
-
-  <!-- contact section starts -->
-  <section class="contact" id="contact">
-
-    <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-    <div class="container">
-      <div class="content">
-        <div class="image-box">
-          <img draggable="false" src="./assets/images/contact1.png" alt="">
-        </div>
-        <form id="contact-form">
-
-          <div class="form-group">
-            <div class="field">
-              <input type="text" name="name" placeholder="Name" required>
-              <i class='fas fa-user'></i>
             </div>
-            <div class="field">
-              <input type="text" name="email" placeholder="Email" required>
-              <i class='fas fa-envelope'></i>
+            <h3>Clean, readable code</h3>
+            <p>Well-structured HTML, CSS and JavaScript that is easy to maintain and grow.</p>
+          </article>
+
+          <article class="card benefit" data-reveal>
+            <div class="benefit-visual vis-chart" aria-hidden="true">
+              <div class="chart-tip">
+                <div><span><i></i>Mobile</span><b>&#10003;</b></div>
+                <div><span><i></i>Desktop</span><b>&#10003;</b></div>
+              </div>
+              <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0" stop-color="#111113" stop-opacity="0.12" />
+                    <stop offset="1" stop-color="#111113" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M0 95 L40 70 L80 82 L120 45 L160 60 L200 25 L240 48 L300 15 L300 120 L0 120 Z"
+                  fill="url(#chart-fill)" />
+                <path d="M0 95 L40 70 L80 82 L120 45 L160 60 L200 25 L240 48 L300 15" fill="none"
+                  stroke="#111113" stroke-width="1.5" />
+                <path d="M0 105 L40 92 L80 98 L120 75 L160 84 L200 62 L240 74 L300 55" fill="none"
+                  stroke="#a1a1aa" stroke-width="1.5" stroke-dasharray="4 4" />
+              </svg>
             </div>
-            <div class="field">
-              <input type="text" name="phone" placeholder="Phone">
-              <i class='fas fa-phone-alt'></i>
+            <h3>Websites built to perform</h3>
+            <p>Fast, responsive pages that look sharp on every screen and load quickly.</p>
+          </article>
+
+          <article class="card benefit" data-reveal>
+            <div class="benefit-visual vis-ml" aria-hidden="true">
+              <div class="predict">
+                <div class="predict-img"><i class="ph ph-image"></i></div>
+                <div class="predict-rows">
+                  <div><span>Class A</span><b style="--w:92%"></b><em>0.92</em></div>
+                  <div><span>Class B</span><b style="--w:6%"></b><em>0.06</em></div>
+                  <div><span>Class C</span><b style="--w:2%"></b><em>0.02</em></div>
+                </div>
+              </div>
             </div>
-            <div class="message">
-              <textarea placeholder="Message" name="message" required></textarea>
-              <i class="fas fa-comment-dots"></i>
+            <h3>Smarter with machine learning</h3>
+            <p>Practical AI features like image classification, built and deployed with Python.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- benefits section ends -->
+
+
+    <!-- work section starts -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="pill">Selected work</span>
+          <h2>Projects with clarity</h2>
+          <p>A collection of web, machine learning and leadership work from my studies and practice.</p>
+        </div>
+
+        <div class="projects" id="projects-grid"></div>
+
+        <div class="section-foot" data-reveal>
+          <a href="./projects/" class="btn btn-light">View all projects <i class="ph ph-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </section>
+    <!-- work section ends -->
+
+
+    <!-- why section starts -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head split" data-reveal>
+          <div>
+            <span class="pill">Why choose me</span>
+            <h2>Code built around lasting clarity</h2>
+          </div>
+          <p>I bring structure, clean code and careful testing together to create websites that are easy to use and
+            easy to grow.</p>
+        </div>
+
+        <div class="bento">
+          <div class="bento-col">
+            <div class="card bento-sm" data-reveal>
+              <img src="./assets/images/educat/diu.jpg" alt="" class="bento-avatar">
+              <span>Daffodil International University</span>
+            </div>
+            <div class="card bento-tall" data-reveal>
+              <p>Clear, maintainable code shaped around every project goal.</p>
+              <div class="bento-num">
+                <strong data-count="3.18" data-decimals="2">3.18</strong>
+                <span>CGPA in CSE</span>
+              </div>
             </div>
           </div>
-          <div class="button-area">
-            <button type="submit">
-              Submit <i class="fa fa-paper-plane"></i></button>
+
+          <div class="bento-col">
+            <div class="card bento-tall" data-reveal>
+              <p>Responsive websites and web apps delivered with care.</p>
+              <div class="bento-num">
+                <strong><span data-count="6">6</span></strong>
+                <span>Featured projects</span>
+              </div>
+            </div>
+            <div class="card bento-sm" data-reveal>
+              <span class="status-dot"></span>
+              <span>Available for projects</span>
+            </div>
           </div>
-        </form>
-      </div>
-    </div>
-  </section>
-  <!-- contact section ends -->
 
-
-  <!-- footer section starts -->
-  <section class="footer">
-
-    <div class="box-container">
-
-      <div class="box">
-        <h3>Munna's Portfolio</h3>
-        <p>Thank you for visiting my personal portfolio website. I am open to UI/UX, web, machine learning, and project
-          coordination opportunities.</p>
-      </div>
-
-      <div class="box">
-        <h3>quick links</h3>
-        <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-        <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-        <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-        <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-        <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
-      </div>
-
-      <div class="box">
-        <h3>contact info</h3>
-        <p> <i class="fas fa-phone"></i>+8801711127303</p>
-        <p> <i class="fas fa-envelope"></i>munjurulahsan@gmail.com</p>
-        <p> <i class="fas fa-map-marked-alt"></i>Mirpur, Dhaka, Bangladesh</p>
-        <p> <i class="fab fa-linkedin"></i>munjurul-ahsan</p>
-        <div class="share">
-
-          <a href="mailto:munjurulahsan@gmail.com" class="fas fa-envelope" aria-label="Mail"></a>
-          <a href="tel:+8801711127303" class="fas fa-phone" aria-label="Phone"></a>
-          <a href="https://www.linkedin.com/in/munjurul-ahsan/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
+          <div class="card bento-dark dark-surface" data-reveal>
+            <p>I help people and teams turn ideas into fast, practical websites that feel clear and easy to use.</p>
+            <div class="dark-foot">
+              <div class="score">
+                <strong>5.00</strong>
+                <div>
+                  <span class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                      class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span>
+                  <span>GPA in both HSC &amp; SSC</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-
-    <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="mailto:munjurulahsan@gmail.com"> Md.
-        Munjurul Ahsan Munna</a></h1>
-
-  </section>
-  <!-- footer section ends -->
+    </section>
+    <!-- why section ends -->
 
 
-  <!-- scroll top btn -->
-  <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-  <!-- scroll back to top -->
+    <!-- services section starts -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <h2>Development services for modern ideas</h2>
+          <p>Focused development support to help people and businesses build clearer, faster and smarter websites.</p>
+        </div>
+
+        <div class="services">
+          <div class="service-list">
+            <div class="service-item" data-reveal>
+              <i class="ph ph-code"></i>
+              <h3>Front-end development</h3>
+              <p>Building responsive, polished websites with clean structure, smooth interactions and launch-ready
+                execution.</p>
+            </div>
+            <div class="service-item" data-reveal>
+              <i class="ph ph-devices"></i>
+              <h3>Responsive websites</h3>
+              <p>Layouts that adapt to every screen, from phones to wide desktops, without losing clarity.</p>
+            </div>
+            <div class="service-item" data-reveal>
+              <i class="ph ph-brain"></i>
+              <h3>Machine learning features</h3>
+              <p>Image classification and data-driven features that make web applications smarter.</p>
+            </div>
+          </div>
+
+          <div class="stack-panel" data-reveal aria-hidden="true">
+            <div class="stack">
+              <div class="stack-layer"><b></b><i></i><i></i><i></i>
+                <div class="row"><span></span><span></span><span></span></div>
+              </div>
+              <div class="stack-layer"><b></b><i></i><i></i>
+                <div class="row"><span></span><span></span></div>
+              </div>
+              <div class="stack-layer"><b></b><i></i><i></i><i></i>
+                <div class="block"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services section ends -->
 
 
-  <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-  <!-- jquery cdn -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- process section starts -->
+    <section class="section" id="process">
+      <div class="container process">
+        <div class="section-head" data-reveal>
+          <span class="pill">Process</span>
+          <h2>How the process flows with clarity</h2>
+          <p>A clear, collaborative workflow that moves each project from first idea to a launched website.</p>
+        </div>
 
-  <!-- typed.js cdn -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
-    integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <ol class="process-steps">
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-users-three"></i></span>
+            <div>
+              <h3>Discovery</h3>
+              <p>Understanding your goals, audience, content and what the website needs to achieve.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-lightbulb"></i></span>
+            <div>
+              <h3>Planning</h3>
+              <p>Defining the structure, pages and features before any code is written.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-layout"></i></span>
+            <div>
+              <h3>Design</h3>
+              <p>Shaping layouts, typography and the overall look with a clear visual direction.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-code"></i></span>
+            <div>
+              <h3>Development</h3>
+              <p>Turning the design into responsive, well-structured pages with smooth interactions.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-magnifying-glass"></i></span>
+            <div>
+              <h3>Testing</h3>
+              <p>Checking every page across browsers and devices so nothing breaks.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="process-icon"><i class="ph ph-rocket"></i></span>
+            <div>
+              <h3>Launch</h3>
+              <p>Publishing the site and handing over everything you need to keep it running.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- process section ends -->
 
-  <!-- particle.js links -->
-  <script src="./assets/js/particles.min.js"></script>
-  <script src="./assets/js/app.js"></script>
 
-  <!-- vanilla tilt.js links -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
-    integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- expertise section starts -->
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="pill">Expertise</span>
+          <h2>Development support with clear direction</h2>
+          <p>A focused mix of planning, design and clean code to help ideas become websites that are ready to launch
+            with confidence.</p>
+        </div>
 
-  <!-- scroll reveal anim -->
-  <script src="https://unpkg.com/scrollreveal"></script>
+        <div class="expertise">
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-lightning"></i></span>
+            <div>
+              <h3>Speed</h3>
+              <p>Fast-loading pages that keep visitors engaged.</p>
+            </div>
+          </div>
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-magic-wand"></i></span>
+            <div>
+              <h3>Clean code</h3>
+              <p>Readable, well-structured code that's easy to maintain.</p>
+            </div>
+          </div>
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-devices"></i></span>
+            <div>
+              <h3>Responsive</h3>
+              <p>Layouts that adapt smoothly to every screen size.</p>
+            </div>
+          </div>
+          <div class="card exp wide dark-surface" data-reveal>
+            <span class="feature-icon"><i class="ph ph-palette"></i></span>
+            <div>
+              <h3>Modern look</h3>
+              <p>Clean, modern interfaces with smooth interactions that make a strong first impression.</p>
+            </div>
+          </div>
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-trophy"></i></span>
+            <div>
+              <h3>Quality</h3>
+              <p>Careful testing across browsers and devices before launch.</p>
+            </div>
+          </div>
+          <div class="card exp wide" data-reveal>
+            <span class="feature-icon"><i class="ph ph-crosshair"></i></span>
+            <div>
+              <h3>Focus</h3>
+              <p>Every page is built around a clear goal — what visitors need to find and what you want them to do
+                next.</p>
+            </div>
+          </div>
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-headset"></i></span>
+            <div>
+              <h3>Support</h3>
+              <p>Help with updates and fixes after the website goes live.</p>
+            </div>
+          </div>
+          <div class="card exp" data-reveal>
+            <span class="feature-icon"><i class="ph ph-shield-check"></i></span>
+            <div>
+              <h3>Reliability</h3>
+              <p>Dependable builds using proven, well-supported tools.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- expertise section ends -->
 
-  <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+    <!-- testimonials section (shown when data/testimonials.json has entries) -->
+    <section class="section" id="testimonials" hidden>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="pill">Testimonials</span>
+          <h2>What clients say</h2>
+        </div>
+        <div class="testimonials" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+
+    <!-- pricing section (shown when data/pricing.json has entries) -->
+    <section class="section" id="pricing" hidden>
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="pill">Pricing</span>
+          <h2>Simple packages, clear outcomes</h2>
+          <p>Focused packages for websites and web applications.</p>
+        </div>
+        <div class="pricing" id="pricing-grid"></div>
+      </div>
+    </section>
+
+
+    <!-- faq section starts -->
+    <section class="section" id="faq">
+      <div class="container faq">
+        <div class="section-head" data-reveal>
+          <span class="pill">FAQ</span>
+          <h2>Explore common questions</h2>
+          <p>Answers about the work, availability and how to get started.</p>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+    <!-- faq section ends -->
+
+  </main>
+
+  <div data-component="footer"></div>
+
+  <!-- ==== JAVASCRIPT CDNS ==== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 
   <script src="./assets/js/script.js"></script>
 
