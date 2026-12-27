@@ -1,62 +1,156 @@
 [
   {
+    "name": "Lunéa",
+    "desc": "A warm, editorial skincare store with a floating product reveal and a fanned carousel of formulas.",
+    "category": "ecommerce",
+    "links": {
+      "view": "https://fynitekits.com/kits/lunea-skincare-brand-store",
+      "code": "#"
+    },
+    "image": "projects/lunea.webp",
+    "imageAlt": "Lunéa skincare store with a jar of cream over the brand name"
+  },
+  {
+    "name": "Bloxie",
+    "desc": "A playful landing page for a website builder, with 3D bricks in a Three.js hero and a pinned how-it-works section.",
+    "category": "landing",
+    "links": {
+      "view": "https://fynitekits.com/kits/bloxie-website-builder-landing-page",
+      "code": "#"
+    },
+    "image": "projects/bloxie.webp",
+    "imageAlt": "Bloxie landing page with a pyramid of coloured 3D bricks"
+  },
+  {
+    "name": "Biolum",
+    "desc": "An editorial website with a real-time Three.js betta fish, chapter navigation and GSAP motion.",
+    "category": "web",
+    "links": {
+      "view": "https://fynitekits.com/kits/biolum-marine-specimen-3d-editorial-site",
+      "code": "#"
+    },
+    "image": "projects/biolum.webp",
+    "imageAlt": "Biolum website with a glowing blue and red betta fish"
+  },
+  {
+    "name": "Crewline OS",
+    "desc": "An AI agent website built as a desktop in Next.js, with draggable windows, a dock and a live console.",
+    "category": "landing",
+    "links": {
+      "view": "https://fynitekits.com/kits/crewline-os-ai-agents-desktop-website",
+      "code": "#"
+    },
+    "image": "projects/crewline-os.webp",
+    "imageAlt": "Crewline OS website styled as a computer desktop with open windows"
+  },
+  {
+    "name": "Soferd",
+    "desc": "A designer furniture store in Next.js and GSAP, with a film hero, shoppable rooms, product pages, search and a bag.",
+    "category": "ecommerce",
+    "links": {
+      "view": "https://fynitekits.com/kits/soferd-designer-furniture-store",
+      "code": "#"
+    },
+    "image": "projects/soferd.webp",
+    "imageAlt": "Soferd furniture store with a wooden lounge chair"
+  },
+  {
+    "name": "Whack-a-404",
+    "desc": "A playable 404 page in React: whack glitch mice for points and combos, with keyboard play and a saved best score.",
+    "category": "web",
+    "links": {
+      "view": "https://fynitekits.com/kits/whack-a-404-game-page",
+      "code": "#"
+    },
+    "image": "projects/whack-a-404.webp",
+    "imageAlt": "Whack-a-404 game page with cartoon mice on a neon board"
+  },
+  {
+    "name": "Mirevo",
+    "desc": "A speaker store in Next.js with a hero that folds into a card, a sound lab and a colourway picker.",
+    "category": "ecommerce",
+    "links": {
+      "view": "https://fynitekits.com/kits/mirevo-speaker-brand-store",
+      "code": "#"
+    },
+    "image": "projects/mirevo.webp",
+    "imageAlt": "Mirevo speaker store with a walnut bookshelf speaker"
+  },
+  {
+    "name": "Vellano",
+    "desc": "A calm car brand landing page in Next.js and Motion, where the car drives in on a year ruler across five generations.",
+    "category": "landing",
+    "links": {
+      "view": "https://fynitekits.com/kits/vellano-classic-car-heritage-landing-page",
+      "code": "#"
+    },
+    "image": "projects/vellano.webp",
+    "imageAlt": "Vellano landing page with a red classic car and the year 1964"
+  },
+  {
     "name": "UI/UX Product Design",
     "desc": "User-centered digital product design work using Figma, wireframes, interface patterns, and client-focused problem solving.",
-    "image": "webuiclones",
     "category": "design",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "projects/ui-design.svg",
+    "imageAlt": "Illustration of a desktop and a mobile interface layout"
   },
   {
     "name": "AI Image Classification",
     "desc": "Machine learning project work focused on building and deploying AI-based image classification solutions.",
-    "image": "cryptotracker",
     "category": "ml",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "projects/image-classification.svg",
+    "imageAlt": "Illustration of an image being sorted into classes"
   },
   {
     "name": "Data-Driven Application",
     "desc": "Data-driven application work combining computer science fundamentals, model experimentation, and practical deployment thinking.",
-    "image": "reactprojects",
     "category": "ml",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "projects/data-application.svg",
+    "imageAlt": "Illustration of a data dashboard"
   },
   {
     "name": "Portfolio Website",
     "desc": "Personal portfolio website customized to present education, skills, projects, and contact information from the CV.",
-    "image": "composey",
     "category": "web",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "projects/portfolio-2026.webp",
+    "imageAlt": "The home page of this portfolio"
   },
   {
     "name": "Responsive Web Pages",
     "desc": "Front-end practice with HTML, CSS, and Bootstrap for clean, responsive web layouts and digital experiences.",
-    "image": "bootstraptemplate",
     "category": "web",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "projects/bootstraptemplate.webp",
+    "imageAlt": "A responsive landing page built with Bootstrap"
   },
   {
     "name": "DIU_CYBERCON 2025",
     "desc": "Organizer experience for a National CTF Competition at Daffodil International University, supporting coordination and event execution.",
-    "image": "hulu",
     "category": "leadership",
     "links": {
       "view": "#",
       "code": "#"
-    }
+    },
+    "image": "educat/diu.jpg",
+    "imageAlt": "The Daffodil International University campus, where the event was held"
   }
 ]

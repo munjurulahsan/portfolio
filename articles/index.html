@@ -6,55 +6,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Articles | Munjurul Ahsan Munna</title>
   <meta name="description" content="Articles by Md. Munjurul Ahsan Munna on web development, machine learning and process.">
-  <!-- Fonts -->
+  <meta name="theme-color" content="#f4f5f8">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light" } catch { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&family=Mrs+Saint+Delafield&display=swap"
-    rel="stylesheet">
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
-  <!-- Custom CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <!-- Favicon -->
-  <link id="favicon" rel="shortcut icon" href="../assets/images/favicon-munna.png" type="image/png">
+  <link id="favicon" rel="shortcut icon" href="../assets/images/munna/favicon.png" type="image/png">
 </head>
 
 <body id="top" data-root="../" data-page="articles" data-load="articles" oncontextmenu="return false">
 
   <div data-component="nav"></div>
 
-  <main>
+  <main id="main">
+    <header class="container page-head">
+      <h1>Articles</h1>
+      <p>Notes on web development, machine learning and building things that work.</p>
+    </header>
 
-    <section>
+    <section class="section" aria-label="Article list">
       <div class="container">
-        <div class="page-head">
-          <span class="pill" data-reveal>Journal</span>
-          <h1 data-split>Thoughts on code, process, and clarity</h1>
-          <p data-reveal>A collection of ideas, notes and practical reflections on web development, machine learning
-            and building things that work.</p>
-        </div>
-
-        <div class="tabs" id="article-filters" data-reveal></div>
+        <div class="tabs" id="article-filters"></div>
         <div class="articles" id="articles-grid"></div>
-        <div class="card empty-state" id="articles-empty" hidden>
-          <span class="feature-icon"><i class="ph ph-file-text"></i></span>
-          <h3>Articles are coming soon</h3>
-          <p>I'm writing my first posts about web development and machine learning. Check back soon.</p>
+        <div class="card empty" id="articles-empty" hidden>
+          <div>
+            <h2>First posts are coming soon</h2>
+            <p>I'm writing about web development and machine learning. Until then, the projects show what I've been working on.</p>
+            <a href="../projects/" class="btn">See my projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <img src="../assets/images/munna/office-tie.webp" alt="Munna in a grey suit and tie in an office" width="1122" height="1402">
         </div>
-        <div class="load-more"><button class="btn btn-light btn-sm" id="articles-more" hidden>Load more</button></div>
+        <div class="load-more"><button class="btn btn-line plain" id="articles-more" hidden>Load more</button></div>
       </div>
     </section>
-
   </main>
 
-  <div data-component="footer"></div>
+  <div data-component="cta"></div>
 
-  <!-- ==== JAVASCRIPT CDNS ==== -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <div data-component="footer"></div>
 
   <script src="../assets/js/script.js"></script>
 

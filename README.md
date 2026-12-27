@@ -14,22 +14,25 @@ Portfolio website built using HTML5, CSS3 and vanilla JavaScript.
 ![Canva](https://img.shields.io/badge/canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
 
 ### Extras :
-GSAP (ScrollTrigger), Lenis smooth scroll, Phosphor Icons and JSON
+Outfit (Google Fonts), light and dark themes, and JSON. No JavaScript libraries.
 
 ## ✏️ Editing content
 Most content lives in the `data/` folder — edit the JSON and the pages update:
 
 | File | Shows on |
 | --- | --- |
-| `data/projects.json` | Home (first 6) and the Projects page |
-| `data/skills.json` | Logo strip under the hero |
+| `data/projects.json` | Home (first 4) and the Projects page |
+| `data/skills.json` | Moving logo strips (items with an `icon`) and the skill cards (`group` picks the card) |
 | `data/articles.json` | Articles page and `articles/post.html?slug=...` |
 | `data/testimonials.json` | Home testimonials (hidden while empty) |
 | `data/pricing.json` | Home pricing (hidden while empty) |
 | `data/faq.json` | Home FAQ |
 
-The navbar, footer, call-to-action block and contact details (email, phone, LinkedIn) are defined once in
+The navbar, footer, call-to-action block and contact details (email, phone, LinkedIn, X) are defined once in
 `assets/js/script.js` (`site` object and templates), so every page stays in sync.
+
+In `data/projects.json`, `image` is a path inside `assets/images/`. Leave it out and the card shows text only.
+Put a real URL in `links.view` and the project becomes a link.
 
 Example article:
 ```json
@@ -46,8 +49,7 @@ Example article:
 ```
 
 ## 📌 Munjurul Ahsan Munna 🙈 :
-![hero](./assets/images/Convo3.jpg)
-![skills](./assets/images/Convo9jpg.jpg)
+![Munjurul Ahsan Munna](./assets/images/munna/banner.webp)
 
 
 <h2>📬 Contact</h2>
